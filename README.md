@@ -1,4 +1,4 @@
-# Capital Admin Interface
+# Capital Admin Interface [![Listed in Awesome YOURLS!](https://img.shields.io/badge/Awesome-YOURLS-C5A3BE)](https://github.com/YOURLS/awesome-yourls/)
 
 This plugin was created because inconsistencies annoy me. <br>
 Developed for Your Own URL Shortener ([YOURLS](https://yourls.org)) `v1.10.4` and above.
